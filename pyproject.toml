@@ -1,0 +1,15 @@
+[project]
+name = "kakaotalk-chat-analyzer"
+version = "0.1.0"
+description = "Extract and analyze URLs from KakaoTalk open chats via kakaocli for blog post generation"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28",
+]
+
+[project.scripts]
+kakao-chat = "kakao_chat_analyzer.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"
